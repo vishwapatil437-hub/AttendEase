@@ -1,0 +1,6 @@
+{
+  "name": "AttendEase – Smart Attendance Management System",
+  "description": "Smart student attendance management platform for Vishwa Patil to track semester attendance, subject-wise metrics, and downloadable attendance reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
